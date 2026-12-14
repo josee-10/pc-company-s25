@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F1F5F9;
+    color: #1E293B;
+}
+
+.barra-superior {
+    background-color: #121212;
+    color: #FFFFFF;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #E50914;
+}
+
+.contenedor-principal {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.catalogo, .carrito-caja {
+    background: #FFFFFF;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.tarjeta-producto {
+    border: 1px solid #E2E8F0;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.precio {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #E50914;
+}
+
+.carrito-caja ul {
+    list-style: none;
+    margin: 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.totales p {
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-rojo {
+    background: #E50914;
+    color: #FFFFFF;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-rojo:hover {
+    background: #B80710;
+}
+
+/* ========================================================= */
+/* SESIÓN 25: ESTILOS DE LA VENTANA MODAL Y SPINNER          */
+/* ========================================================= */
+.modal-fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-caja {
+    background: #FFFFFF;
+    width: 420px;
+    border-radius: 6px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-caja h3 {
+    color: #121212;
+    border-bottom: 2px solid #E50914;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.modal-caja p {
+    font-size: 0.85rem;
+    color: #4A5568;
+    margin-bottom: 15px;
+}
+
+.campo {
+    margin-bottom: 12px;
+}
+
+.campo label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #CBD5E1;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.modal-botones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-gris {
+    background: #E2E8F0;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SPINNER GIRATORIO DE CARGA */
+.spinner-caja {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    color: #E50914;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.spinner {
+    width: 22px;
+    height: 22px;
+    border: 3px solid #E2E8F0;
+    border-top-color: #E50914;
+    border-radius: 50%;
+    animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
